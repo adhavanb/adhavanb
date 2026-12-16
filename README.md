@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:1F3A5F&height=180&section=header&text=Adhavan%20B&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20(Full%20Stack)%20%7C%20BE%20CSE%20(Cyber%20Security)&descAlignY=58&descSize=15" width="100%"/>
+<img src="./banner.svg" width="100%" alt="Adhavan B - Software Developer (Full Stack)"/>
 
 <div align="center">
 
@@ -69,6 +69,6 @@ Looking for a **stipend internship from December 2026 to May 2027**. I can join 
 
 **adhavanbalakrishnan03@gmail.com**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F3A5F,100:0B1F3A&height=90&section=footer" width="100%"/>
+
 
 </div>
