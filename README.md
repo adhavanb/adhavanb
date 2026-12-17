@@ -1,8 +1,8 @@
 ![Adhavan B](banner.svg)
 
-<div align="center">
+![216 contributions in the last year](contributions.svg)
 
-# Adhavan B
+<div align="center">
 
 ### Software Developer (Full Stack) · BE CSE (Cyber Security)
 
@@ -25,7 +25,7 @@ I build and deploy live web products for real users. I developed dynamic college
 
 ---
 
-## Projects
+## Featured Projects
 
 <table>
 <tr>
@@ -35,7 +35,8 @@ I build and deploy live web products for real users. I developed dynamic college
 Live e-commerce website — product listings, online orders, same-day delivery.
 
 **Stack:** Next.js · React · Tailwind CSS · Supabase  
-**Live:** [floriststudio.co.in](https://www.floriststudio.co.in/)
+**Live:** [floriststudio.co.in](https://www.floriststudio.co.in/)  
+**Repo:** [adhavanb/floriststudio](https://github.com/adhavanb/floriststudio)
 
 </td>
 <td width="50%">
@@ -63,11 +64,28 @@ Dynamic college website — admissions, faculty, news, gallery, admin CMS.
 Dynamic college website — admissions, faculty, news, gallery, admin CMS.
 
 **Stack:** React · TypeScript · Tailwind CSS · PHP · MySQL  
-**Live:** [jkkmihscp.org](https://jkkmihscp.org/)
+**Live:** [jkkmihscp.org](https://jkkmihscp.org/)  
+**Repo:** [adhavanb/JKKM_PHARMACY_ERODE](https://github.com/adhavanb/JKKM_PHARMACY_ERODE)
 
 </td>
 </tr>
 </table>
+
+---
+
+## All Repositories
+
+| Repository | Language | Project |
+|---|---|---|
+| [floriststudio](https://github.com/adhavanb/floriststudio) | TypeScript | Florist Studio live e-commerce website |
+| [JKKMCT](https://github.com/adhavanb/JKKMCT) | HTML | JKKMCT college website redesign |
+| [JKKM_PHARMACY_ERODE](https://github.com/adhavanb/JKKM_PHARMACY_ERODE) | JavaScript | JKKM Pharmacy college website |
+| [complete-screen-suite](https://github.com/adhavanb/complete-screen-suite) | TypeScript | CYBER SENTINEL AI demo screens |
+| [verdant-campus](https://github.com/adhavanb/verdant-campus) | TypeScript | Campus web project |
+| [face-swap](https://github.com/adhavanb/face-swap) | TypeScript | Face swap web app |
+| [face-swap-studio](https://github.com/adhavanb/face-swap-studio) | TypeScript | Face swap studio web app |
+| [birthday-hugs](https://github.com/adhavanb/birthday-hugs) | TypeScript | Birthday web experience |
+| [adhavanb](https://github.com/adhavanb/adhavanb) | Markdown / SVG | This GitHub profile |
 
 ---
 
