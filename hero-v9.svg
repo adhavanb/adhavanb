@@ -1,59 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="#0B192A"/><stop offset="0.55" stop-color="#300A6E"/><stop offset="1" stop-color="#0B192A"/>
-</linearGradient>
-<linearGradient id="pink" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#FF9A94"/><stop offset="0.5" stop-color="#FF2D2B"/><stop offset="1" stop-color="#C10A28"/>
-</linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B192A"/><stop offset="0.6" stop-color="#300A6E"/><stop offset="1" stop-color="#03226A"/></linearGradient>
+<linearGradient id="cy" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF9A94"/><stop offset="0.5" stop-color="#FF2D2B"/><stop offset="1" stop-color="#C10A28"/></linearGradient>
 </defs>
-<rect width="1200" height="440" fill="url(#bg)"/>
-<circle cx="930" cy="90" r="86" fill="#FF2D2B" opacity="0.85">
-<animate attributeName="cy" values="90;74;90" dur="5s" repeatCount="indefinite"/>
-<animate attributeName="r" values="86;94;86" dur="6s" repeatCount="indefinite"/></circle>
-<circle cx="902" cy="62" r="28" fill="#FFFFFF" opacity="0.14">
-<animate attributeName="cy" values="62;46;62" dur="5s" repeatCount="indefinite"/></circle><circle cx="1030" cy="150" r="64" fill="#0D584C" opacity="0.85">
-<animate attributeName="cy" values="150;134;150" dur="6s" repeatCount="indefinite"/>
-<animate attributeName="r" values="64;72;64" dur="7s" repeatCount="indefinite"/></circle>
-<circle cx="1009" cy="129" r="21" fill="#FFFFFF" opacity="0.14">
-<animate attributeName="cy" values="129;113;129" dur="6s" repeatCount="indefinite"/></circle><circle cx="980" cy="240" r="96" fill="#0B192A" opacity="0.85">
-<animate attributeName="cy" values="240;224;240" dur="7s" repeatCount="indefinite"/>
-<animate attributeName="r" values="96;104;96" dur="8s" repeatCount="indefinite"/></circle>
-<circle cx="948" cy="208" r="32" fill="#FFFFFF" opacity="0.14">
-<animate attributeName="cy" values="208;192;208" dur="7s" repeatCount="indefinite"/></circle><circle cx="1090" cy="300" r="58" fill="#FF2D2B" opacity="0.85">
-<animate attributeName="cy" values="300;284;300" dur="8s" repeatCount="indefinite"/>
-<animate attributeName="r" values="58;66;58" dur="9s" repeatCount="indefinite"/></circle>
-<circle cx="1071" cy="281" r="19" fill="#FFFFFF" opacity="0.14">
-<animate attributeName="cy" values="281;265;281" dur="8s" repeatCount="indefinite"/></circle><circle cx="900" cy="330" r="52" fill="#0D584C" opacity="0.85">
-<animate attributeName="cy" values="330;314;330" dur="9s" repeatCount="indefinite"/>
-<animate attributeName="r" values="52;60;52" dur="10s" repeatCount="indefinite"/></circle>
-<circle cx="883" cy="313" r="17" fill="#FFFFFF" opacity="0.14">
-<animate attributeName="cy" values="313;297;313" dur="9s" repeatCount="indefinite"/></circle><circle cx="1120" cy="110" r="40" fill="#0D584C" opacity="0.85">
-<animate attributeName="cy" values="110;94;110" dur="10s" repeatCount="indefinite"/>
-<animate attributeName="r" values="40;48;40" dur="11s" repeatCount="indefinite"/></circle>
-<circle cx="1107" cy="97" r="13" fill="#FFFFFF" opacity="0.14">
-<animate attributeName="cy" values="97;81;97" dur="10s" repeatCount="indefinite"/></circle>
-<g font-family="Arial Black,Arial,sans-serif">
-<text x="72" y="92" font-size="19" letter-spacing="7" fill="#C7C9F5" font-family="Arial" font-weight="bold">SOFTWARE DEVELOPER — FULL STACK</text>
-<g transform="skewX(-7)">
-<text x="112" y="196" font-size="104" font-weight="900" letter-spacing="2" fill="#14090D" opacity="0.65">ADHAVAN</text>
-<text x="104" y="188" font-size="104" font-weight="900" letter-spacing="2" fill="url(#pink)">ADHAVAN</text>
-<text x="112" y="292" font-size="104" font-weight="900" letter-spacing="2" fill="#14090D" opacity="0.65">B</text>
-<text x="104" y="284" font-size="104" font-weight="900" letter-spacing="2" fill="#FF9A94">B</text>
+<rect width="1200" height="460" fill="url(#bg)"/>
+<polygon points="820,36 833,43 833,57 820,64 807,57 807,43" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="850,36 863,43 863,57 850,64 837,57 837,43" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="880,36 893,43 893,57 880,64 867,57 867,43" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="910,36 923,43 923,57 910,64 897,57 897,43" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="940,36 953,43 953,57 940,64 927,57 927,43" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="970,36 983,43 983,57 970,64 957,57 957,43" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1000,36 1013,43 1013,57 1000,64 987,57 987,43" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1030,36 1043,43 1043,57 1030,64 1017,57 1017,43" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1060,36 1073,43 1073,57 1060,64 1047,57 1047,43" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1090,36 1103,43 1103,57 1090,64 1077,57 1077,43" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1120,36 1133,43 1133,57 1120,64 1107,57 1107,43" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1150,36 1163,43 1163,57 1150,64 1137,57 1137,43" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="835,62 848,69 848,83 835,90 822,83 822,69" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="865,62 878,69 878,83 865,90 852,83 852,69" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="895,62 908,69 908,83 895,90 882,83 882,69" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="925,62 938,69 938,83 925,90 912,83 912,69" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="955,62 968,69 968,83 955,90 942,83 942,69" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="985,62 998,69 998,83 985,90 972,83 972,69" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1015,62 1028,69 1028,83 1015,90 1002,83 1002,69" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1045,62 1058,69 1058,83 1045,90 1032,83 1032,69" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1075,62 1088,69 1088,83 1075,90 1062,83 1062,69" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1105,62 1118,69 1118,83 1105,90 1092,83 1092,69" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1135,62 1148,69 1148,83 1135,90 1122,83 1122,69" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1165,62 1178,69 1178,83 1165,90 1152,83 1152,69" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="820,88 833,95 833,109 820,116 807,109 807,95" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="850,88 863,95 863,109 850,116 837,109 837,95" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="880,88 893,95 893,109 880,116 867,109 867,95" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="910,88 923,95 923,109 910,116 897,109 897,95" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="940,88 953,95 953,109 940,116 927,109 927,95" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="970,88 983,95 983,109 970,116 957,109 957,95" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1000,88 1013,95 1013,109 1000,116 987,109 987,95" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1030,88 1043,95 1043,109 1030,116 1017,109 1017,95" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1060,88 1073,95 1073,109 1060,116 1047,109 1047,95" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1090,88 1103,95 1103,109 1090,116 1077,109 1077,95" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1120,88 1133,95 1133,109 1120,116 1107,109 1107,95" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1150,88 1163,95 1163,109 1150,116 1137,109 1137,95" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="835,114 848,121 848,135 835,142 822,135 822,121" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="865,114 878,121 878,135 865,142 852,135 852,121" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="895,114 908,121 908,135 895,142 882,135 882,121" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="925,114 938,121 938,135 925,142 912,135 912,121" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="955,114 968,121 968,135 955,142 942,135 942,121" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="985,114 998,121 998,135 985,142 972,135 972,121" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1015,114 1028,121 1028,135 1015,142 1002,135 1002,121" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1045,114 1058,121 1058,135 1045,142 1032,135 1032,121" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1075,114 1088,121 1088,135 1075,142 1062,135 1062,121" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1105,114 1118,121 1118,135 1105,142 1092,135 1092,121" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1135,114 1148,121 1148,135 1135,142 1122,135 1122,121" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1165,114 1178,121 1178,135 1165,142 1152,135 1152,121" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="820,140 833,147 833,161 820,168 807,161 807,147" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="850,140 863,147 863,161 850,168 837,161 837,147" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="880,140 893,147 893,161 880,168 867,161 867,147" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="910,140 923,147 923,161 910,168 897,161 897,147" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="940,140 953,147 953,161 940,168 927,161 927,147" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="970,140 983,147 983,161 970,168 957,161 957,147" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1000,140 1013,147 1013,161 1000,168 987,161 987,147" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1030,140 1043,147 1043,161 1030,168 1017,161 1017,147" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1060,140 1073,147 1073,161 1060,168 1047,161 1047,147" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1090,140 1103,147 1103,161 1090,168 1077,161 1077,147" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1120,140 1133,147 1133,161 1120,168 1107,161 1107,147" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1150,140 1163,147 1163,161 1150,168 1137,161 1137,147" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="835,166 848,173 848,187 835,194 822,187 822,173" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="865,166 878,173 878,187 865,194 852,187 852,173" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="895,166 908,173 908,187 895,194 882,187 882,173" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="925,166 938,173 938,187 925,194 912,187 912,173" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="955,166 968,173 968,187 955,194 942,187 942,173" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="985,166 998,173 998,187 985,194 972,187 972,173" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1015,166 1028,173 1028,187 1015,194 1002,187 1002,173" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1045,166 1058,173 1058,187 1045,194 1032,187 1032,173" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1075,166 1088,173 1088,187 1075,194 1062,187 1062,173" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1105,166 1118,173 1118,187 1105,194 1092,187 1092,173" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1135,166 1148,173 1148,187 1135,194 1122,187 1122,173" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/><polygon points="1165,166 1178,173 1178,187 1165,194 1152,187 1152,173" fill="none" stroke="#FF2D2B" stroke-opacity="0.10"/>
+<rect x="0" width="1200" height="2" fill="#FF2D2B" opacity="0.35"><animate attributeName="y" values="0;458;0" dur="9s" repeatCount="indefinite"/></rect>
+<rect x="24" y="24" width="1152" height="412" rx="18" fill="none" stroke="#FF2D2B" stroke-opacity="0.22"/>
+<g stroke="#FF2D2B" stroke-width="2.5"><path d="M24 64 V24 H64 M1136 24 H1176 V64 M1176 396 V436 H1136 M64 436 H24 V396"/></g>
+
+<g font-family="Arial,sans-serif">
+<text x="72" y="92" font-size="16" letter-spacing="7" fill="#FF2D2B" font-family="Consolas,monospace">CYBER SECURITY × FULL STACK</text>
+<text x="70" y="176" font-size="86" font-weight="900" letter-spacing="1" fill="#F8FAFC">ADHAVAN <tspan fill="url(#cy)">B</tspan></text>
+<rect x="72" y="198" width="430" height="3" fill="url(#cy)"/>
+<text x="72" y="242" font-size="25" letter-spacing="2" fill="#E4E6FF">Developer building secure, live products</text>
+<text x="72" y="280" font-size="19" fill="#C7C9F5">BE CSE (Cyber Security) · Tamil Nadu, India</text>
+<g font-family="Consolas,monospace" font-size="15">
+<rect x="72" y="312" width="150" height="38" rx="19" fill="none" stroke="#FF2D2B" stroke-opacity="0.6"/><text x="147" y="337" text-anchor="middle" fill="#FF9A94">SECURE</text>
+<rect x="238" y="312" width="170" height="38" rx="19" fill="none" stroke="#0D584C"/><text x="323" y="337" text-anchor="middle" fill="#E4E6FF">FULL STACK</text>
+<rect x="424" y="312" width="190" height="38" rx="19" fill="none" stroke="#0D584C"/><text x="519" y="337" text-anchor="middle" fill="#E4E6FF">LIVE PRODUCTS</text></g>
+<text x="72" y="398" font-size="18" fill="#C7C9F5">Building <tspan fill="#FF2D2B" font-weight="bold">Kural AI</tspan> — Tamil voice agent for small businesses</text>
 </g>
-<!-- shard cuts over letters, IN PIECES style -->
-<g fill="#0B192A" opacity="0.9">
-<polygon points="210,96 238,96 214,190 196,190"/>
-<polygon points="392,96 414,96 396,190 380,190"/>
-<polygon points="560,96 590,96 560,190 542,190"/>
-<polygon points="150,206 176,206 152,292 136,292"/>
+
+<!-- premium shield -->
+<g>
+<circle cx="1002" cy="150" r="104" fill="none" stroke="#FF2D2B" stroke-opacity="0.18" stroke-dasharray="6 10">
+<animateTransform attributeName="transform" type="rotate" from="0 1002 150" to="360 1002 150" dur="40s" repeatCount="indefinite"/></circle>
+<circle cx="1002" cy="150" r="84" fill="#FF2D2B" opacity="0.05"/>
+<path d="M1002 66 L1072 92 V150 Q1072 212 1002 240 Q932 212 932 150 V92 Z" fill="#300A6E" stroke="url(#cy)" stroke-width="3"/>
+<path d="M1002 84 L1054 104 V150 Q1054 198 1002 220 Q950 198 950 150 V104 Z" fill="none" stroke="#FF2D2B" stroke-opacity="0.35"/>
+<g stroke="#FF2D2B" stroke-width="2" fill="none">
+<path d="M1002 118 V182 M968 150 H1036"/><circle cx="1002" cy="150" r="17" fill="#0B192A"/><circle cx="1002" cy="150" r="5" fill="#FF2D2B">
+<animate attributeName="r" values="5;8;5" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="968" cy="118" r="4" fill="#FF2D2B"/><circle cx="1036" cy="118" r="4" fill="#FF2D2B"/>
+<circle cx="968" cy="182" r="4" fill="#FF2D2B"/><circle cx="1036" cy="182" r="4" fill="#FF2D2B"/></g>
 </g>
-<g fill="#FF2D2B">
-<polygon points="640,120 690,104 662,150"><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="3.6s" repeatCount="indefinite"/></polygon>
-<polygon points="700,220 738,208 718,244"><animateTransform attributeName="transform" type="translate" values="0 0;0 10;0 0" dur="4.2s" repeatCount="indefinite"/></polygon>
-</g>
-<text x="72" y="346" font-size="24" letter-spacing="3" fill="#E8F1F1" font-family="Arial">BE CSE (CYBER SECURITY) · TAMIL NADU</text>
-<rect x="72" y="366" width="330" height="2.5" fill="#FF2D2B"/>
-<text x="72" y="402" font-size="20" fill="#C7C9F5" font-family="Arial">Building Kural AI — Tamil voice agent</text>
+
+<!-- terminal -->
+<g>
+<rect x="822" y="252" width="330" height="168" rx="12" fill="#0B192A" fill-opacity="0.88" stroke="#0D584C"/>
+<circle cx="844" cy="272" r="5" fill="#FF2D2B"/><circle cx="862" cy="272" r="5" fill="#0D584C"/><circle cx="880" cy="272" r="5" fill="#0D584C"/>
+<text x="1140" y="278" text-anchor="end" font-family="Consolas,monospace" font-size="13" fill="#64748B">secure-shell</text>
+<text x="842" y="292" font-family="Consolas,monospace" font-size="15" fill="#FF2D2B">$ whoami</text><text x="842" y="316" font-family="Consolas,monospace" font-size="15" fill="#C7C9F5">adhavan_b — full_stack_developer</text><text x="842" y="340" font-family="Consolas,monospace" font-size="15" fill="#FF2D2B">$ focus --cyber-security</text><text x="842" y="364" font-family="Consolas,monospace" font-size="15" fill="#C7C9F5">threats monitored · systems secured</text><text x="842" y="388" font-family="Consolas,monospace" font-size="15" fill="#FF2D2B">$ build kural-ai</text><text x="842" y="412" font-family="Consolas,monospace" font-size="15" fill="#C7C9F5">tamil voice agent · deploying...</text>
+<rect x="842" y="404" width="10" height="16" fill="#FF2D2B"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
 </g>
 </svg>
