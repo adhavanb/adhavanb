@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/adhavanb/adhavanb/main/banner.jpg" width="100%" alt="Adhavan B"/>
+![Adhavan B](banner.jpg)
 
 <div align="center">
 
