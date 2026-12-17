@@ -1,61 +1,61 @@
-![Adhavan B](hero-v5.svg)
+![Adhavan B](hero-v6.svg)
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2200&pause=700&color=DA7B93&center=true&vCenter=true&width=760&lines=Full+Stack+Developer;Building+Kural+AI+-+Tamil+Voice+Agent;Live+Websites+for+Real+Users;Open+to+Stipend+Internship+Dec+2026)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2200&pause=700&color=FF2D2B&center=true&vCenter=true&width=760&lines=Full+Stack+Developer;Building+Kural+AI+-+Tamil+Voice+Agent;Live+Websites+for+Real+Users;Open+to+Stipend+Internship+Dec+2026)](https://git.io/typing-svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2F4454?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/adhavan-b-2475913ab)
-[![Email](https://img.shields.io/badge/Email-2E151B?style=for-the-badge&logo=gmail&logoColor=DA7B93)](mailto:adhavanbalakrishnan03@gmail.com)
-[![Live Work](https://img.shields.io/badge/Live_Work-376E6F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.floriststudio.co.in/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B00CF?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/adhavan-b-2475913ab)
+[![Email](https://img.shields.io/badge/Email-300A6E?style=for-the-badge&logo=gmail&logoColor=FF2D2B)](mailto:adhavanbalakrishnan03@gmail.com)
+[![Live Work](https://img.shields.io/badge/Live_Work-0D584C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.floriststudio.co.in/)
 
 **Final-year BE CSE (Cyber Security)** · JKK Munirajah College of Technology, Erode  
 Injikudi, Peralam, Thiruvarur, Tamil Nadu
 
 </div>
 
-![About](head-about.svg)
+![About](head2-about.svg)
 
 I build and deploy live web products for real users. I developed dynamic college websites for JKKM Agricultural Science and JKKM Pharmacy in a four-member team, built a live e-commerce website for a flower shop, and I am currently building **Kural AI**, a Tamil AI voice agent for small businesses.
 
 > Looking for a **stipend internship from December 2026 to May 2027**. I can join immediately.
 
-![Featured Projects](head-projects.svg)
+![Featured Projects](head2-projects.svg)
 
 <div align="center">
 
-<a href="https://www.floriststudio.co.in/"><img src="card-florist-v3.svg" width="32%" alt="Florist Studio"/></a>
-<a href="https://github.com/adhavanb"><img src="card-kural-v3.svg" width="32%" alt="Kural AI"/></a>
-<a href="https://jkkmcas.org/"><img src="card-agri-v3.svg" width="32%" alt="JKKM Agricultural Science"/></a>
+<a href="https://www.floriststudio.co.in/"><img src="card-florist-v4.svg" width="32%" alt="Florist Studio"/></a>
+<a href="https://github.com/adhavanb"><img src="card-kural-v4.svg" width="32%" alt="Kural AI"/></a>
+<a href="https://jkkmcas.org/"><img src="card-agri-v4.svg" width="32%" alt="JKKM Agricultural Science"/></a>
 
-<a href="https://jkkmihscp.org/"><img src="card-pharmacy-v3.svg" width="32%" alt="JKKM Pharmacy"/></a>
-<a href="https://github.com/adhavanb/complete-screen-suite"><img src="card-sentinel-v3.svg" width="32%" alt="CYBER SENTINEL AI"/></a>
-<a href="https://github.com/adhavanb/JKKMCT"><img src="card-jkkmct-v3.svg" width="32%" alt="JKKMCT Website Redesign"/></a>
+<a href="https://jkkmihscp.org/"><img src="card-pharmacy-v4.svg" width="32%" alt="JKKM Pharmacy"/></a>
+<a href="https://github.com/adhavanb/complete-screen-suite"><img src="card-sentinel-v4.svg" width="32%" alt="CYBER SENTINEL AI"/></a>
+<a href="https://github.com/adhavanb/JKKMCT"><img src="card-jkkmct-v4.svg" width="32%" alt="JKKMCT Website Redesign"/></a>
 
 </div>
 
-![All Repositories](head-repos.svg)
+![All Repositories](head2-repos.svg)
 
 <div align="center">
 
-<a href="https://github.com/adhavanb/floriststudio"><img src="repo-1.svg" width="32%" alt="floriststudio"/></a>
-<a href="https://github.com/adhavanb/JKKMCT"><img src="repo-2.svg" width="32%" alt="JKKMCT"/></a>
-<a href="https://github.com/adhavanb/JKKM_PHARMACY_ERODE"><img src="repo-3.svg" width="32%" alt="JKKM_PHARMACY_ERODE"/></a>
+<a href="https://github.com/adhavanb/floriststudio"><img src="repo2-1.svg" width="32%" alt="floriststudio"/></a>
+<a href="https://github.com/adhavanb/JKKMCT"><img src="repo2-2.svg" width="32%" alt="JKKMCT"/></a>
+<a href="https://github.com/adhavanb/JKKM_PHARMACY_ERODE"><img src="repo2-3.svg" width="32%" alt="JKKM_PHARMACY_ERODE"/></a>
 
-<a href="https://github.com/adhavanb/complete-screen-suite"><img src="repo-4.svg" width="32%" alt="complete-screen-suite"/></a>
-<a href="https://github.com/adhavanb/verdant-campus"><img src="repo-5.svg" width="32%" alt="verdant-campus"/></a>
-<a href="https://github.com/adhavanb/face-swap"><img src="repo-6.svg" width="32%" alt="face-swap"/></a>
+<a href="https://github.com/adhavanb/complete-screen-suite"><img src="repo2-4.svg" width="32%" alt="complete-screen-suite"/></a>
+<a href="https://github.com/adhavanb/verdant-campus"><img src="repo2-5.svg" width="32%" alt="verdant-campus"/></a>
+<a href="https://github.com/adhavanb/face-swap"><img src="repo2-6.svg" width="32%" alt="face-swap"/></a>
 
-<a href="https://github.com/adhavanb/face-swap-studio"><img src="repo-7.svg" width="32%" alt="face-swap-studio"/></a>
-<a href="https://github.com/adhavanb/birthday-hugs"><img src="repo-8.svg" width="32%" alt="birthday-hugs"/></a>
-<a href="https://github.com/adhavanb/adhavanb"><img src="repo-9.svg" width="32%" alt="adhavanb"/></a>
+<a href="https://github.com/adhavanb/face-swap-studio"><img src="repo2-7.svg" width="32%" alt="face-swap-studio"/></a>
+<a href="https://github.com/adhavanb/birthday-hugs"><img src="repo2-8.svg" width="32%" alt="birthday-hugs"/></a>
+<a href="https://github.com/adhavanb/adhavanb"><img src="repo2-9.svg" width="32%" alt="adhavanb"/></a>
 
 </div>
 
-![Tech Stack](head-tech.svg)
+![Tech Stack](head2-tech.svg)
 
-![Tech Stack](tech-v5.svg)
+![Tech Stack](tech-v6.svg)
 
-![Education](head-education.svg)
+![Education](head2-education.svg)
 
 **BE Computer Science and Engineering (Cyber Security)** — 2023 to 2027  
 JKK Munirajah College of Technology (Autonomous), Erode  
@@ -69,6 +69,6 @@ CGPA: 7.35 / 10
 
 **adhavanbalakrishnan03@gmail.com · +91 83444 47419**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1C3334,50:376E6F,100:2E151B&height=110&section=footer&text=Thanks%20for%20visiting&fontSize=26&fontColor=DA7B93&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:03226A,50:300A6E,100:C10A28&height=110&section=footer&text=Thanks%20for%20visiting&fontSize=26&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
 
 </div>
