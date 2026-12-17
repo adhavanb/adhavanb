@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="86" viewBox="0 0 1200 86">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1C3334"/><stop offset="1" stop-color="#2E151B"/></linearGradient></defs>
+<rect width="1200" height="86" rx="12" fill="url(#g)"/>
+<polygon points="0,86 90,0 150,0 60,86" fill="#DA7B93" opacity="0.85"/>
+<text x="180" y="56" font-family="Arial Black,Arial" font-size="34" font-weight="900" letter-spacing="4" fill="#F3B7C6" transform="skewX(-5)">ALL REPOSITORIES</text>
+<text x="1080" y="56" font-family="Arial" font-size="26" font-weight="bold" fill="#376E6F">03</text>
+</svg>
