@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#060D1A"/><stop offset="0.55" stop-color="#0A1E33"/><stop offset="1" stop-color="#07271F"/>
+</linearGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#34D399"/></linearGradient>
+<radialGradient id="glow" cx="0.78" cy="0.42" r="0.55">
+<stop offset="0" stop-color="#38BDF8" stop-opacity="0.28"><animate attributeName="stop-opacity" values="0.28;0.16;0.28" dur="5s" repeatCount="indefinite"/></stop>
+<stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+</radialGradient>
+<clipPath id="scr"><rect x="846" y="132" width="300" height="190" rx="8"/></clipPath>
+</defs>
+<rect width="1200" height="440" fill="url(#bg)"/>
+<rect width="1200" height="440" fill="url(#glow)"/>
+<!-- skyline window -->
+<g fill="#0B2438">
+<rect x="760" y="180" width="52" height="260"/><rect x="824" y="130" width="44" height="310"/>
+<rect x="1090" y="160" width="58" height="280"/><rect x="1148" y="210" width="52" height="230"/>
+</g>
+<g fill="#FDE68A">
+<circle cx="782" cy="220" r="2.4"><animate attributeName="opacity" values="1;0.25;1" dur="3.4s" repeatCount="indefinite"/></circle>
+<circle cx="844" cy="190" r="2.4"><animate attributeName="opacity" values="0.3;1;0.3" dur="4.1s" repeatCount="indefinite"/></circle>
+<circle cx="1118" cy="230" r="2.4"><animate attributeName="opacity" values="1;0.3;1" dur="3.8s" repeatCount="indefinite"/></circle>
+<circle cx="1170" cy="280" r="2.4"><animate attributeName="opacity" values="0.3;1;0.3" dur="4.6s" repeatCount="indefinite"/></circle>
+</g>
+<!-- fine grid -->
+<g stroke="#38BDF8" stroke-opacity="0.10">
+<path d="M0 440 L430 330 M260 440 L560 330 M540 440 L690 330 M840 440 L820 330 M1200 440 L980 330"/>
+<path d="M0 368 H1200 M0 400 H1200"/>
+</g>
+
+<!-- typography -->
+<g font-family="Helvetica,Arial,sans-serif">
+<rect x="70" y="82" width="46" height="3" fill="url(#rim)"/>
+<text x="130" y="92" font-size="17" letter-spacing="5" fill="#7DD3FC">SOFTWARE DEVELOPER</text>
+<text x="68" y="168" font-size="76" font-weight="600" letter-spacing="1" fill="#F8FAFC">Adhavan B</text>
+<text x="70" y="210" font-size="27" font-weight="300" letter-spacing="2" fill="#CBD5E1">Full Stack Development</text>
+<text x="70" y="248" font-size="19" fill="#94A3B8">BE CSE (Cyber Security)  ·  Tamil Nadu, India</text>
+<g font-size="16" fill="#E2E8F0">
+<rect x="70" y="282" width="128" height="38" rx="19" fill="none" stroke="#334155"/><text x="94" y="307">React</text>
+<rect x="212" y="282" width="128" height="38" rx="19" fill="none" stroke="#334155"/><text x="232" y="307">Next.js</text>
+<rect x="354" y="282" width="128" height="38" rx="19" fill="none" stroke="#334155"/><text x="388" y="307">Java</text>
+</g>
+<text x="70" y="372" font-size="18" fill="#A7F3D0">Building Kural AI — Tamil voice agent</text>
+<rect x="70" y="388" width="10" height="20" fill="#34D399"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+</g>
+
+<!-- mature anime developer, side profile silhouette -->
+<g>
+<!-- torso / jacket -->
+<path d="M612 440 L628 332 Q640 292 692 282 L742 292 Q786 306 800 352 L818 440 Z" fill="#0F1E30"/>
+<path d="M692 282 L724 330 L756 440 L700 440 L676 330 Z" fill="#132A42"/>
+<path d="M692 282 L724 330 L742 292" fill="none" stroke="url(#rim)" stroke-width="3"/>
+<!-- neck -->
+<path d="M692 238 L694 292 L738 292 L730 246 Z" fill="#C98F66"/>
+<!-- head profile facing right -->
+<path d="M664 150 Q668 96 724 88 Q776 92 786 140 L800 176 Q806 188 794 192 L788 208 Q792 220 780 226 L772 244 Q748 266 716 258 Q676 248 666 206 Z" fill="#D9A276"/>
+<!-- sharp mature hair -->
+<path d="M656 168 Q646 84 716 62 L700 34 L752 58 L770 26 L782 66 Q824 88 812 150 L788 112 L776 156 L748 104 L724 152 L700 102 L682 150 L668 112 Z" fill="#0B1220"/>
+<path d="M656 168 Q646 84 716 62 L700 34 L752 58 L770 26 L782 66 Q824 88 812 150" fill="none" stroke="url(#rim)" stroke-width="3" stroke-linecap="round"/>
+<!-- ear + jaw shade -->
+<ellipse cx="706" cy="188" rx="11" ry="16" fill="#C98F66"/>
+<path d="M730 246 Q756 238 772 218" fill="none" stroke="#B97F57" stroke-width="3" stroke-linecap="round"/>
+<!-- eye, mature sharp -->
+<path d="M748 168 Q762 162 776 168" stroke="#0B1220" stroke-width="4" fill="none" stroke-linecap="round"/>
+<circle cx="764" cy="174" r="3.4" fill="#0B1220"/>
+<!-- headphones, slim professional -->
+<path d="M664 176 Q700 92 786 128" fill="none" stroke="#1E293B" stroke-width="12" stroke-linecap="round"/>
+<rect x="686" y="164" width="34" height="58" rx="14" fill="#111C2E" stroke="#38BDF8" stroke-width="2"/>
+<!-- arm to keyboard, subtle typing -->
+<g><animateTransform attributeName="transform" type="rotate" values="0 760 340;-2.5 760 340;0 760 340" dur="0.9s" repeatCount="indefinite"/>
+<path d="M752 338 Q820 366 884 362" fill="none" stroke="#132A42" stroke-width="34" stroke-linecap="round"/>
+<path d="M752 338 Q820 366 884 362" fill="none" stroke="url(#rim)" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+<ellipse cx="892" cy="362" rx="20" ry="12" fill="#D9A276"/></g>
+</g>
+
+<!-- monitor -->
+<g>
+<rect x="834" y="118" width="324" height="218" rx="12" fill="#0B1220" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="2"/>
+<rect x="846" y="132" width="300" height="190" rx="8" fill="#050B16"/>
+<g clip-path="url(#scr)"><g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -176" dur="7s" repeatCount="indefinite"/>
+<text x="858" y="158" font-family="Consolas,monospace" font-size="16" fill="#7DD3FC">const developer = {</text><text x="858" y="180" font-family="Consolas,monospace" font-size="16" fill="#A7F3D0">  name: 'Adhavan B',</text><text x="858" y="202" font-family="Consolas,monospace" font-size="16" fill="#A7F3D0">  stack: ['React','Next.js'],</text><text x="858" y="224" font-family="Consolas,monospace" font-size="16" fill="#A7F3D0">  focus: 'Full Stack',</text><text x="858" y="246" font-family="Consolas,monospace" font-size="16" fill="#A7F3D0">  building: 'Kural AI'</text><text x="858" y="268" font-family="Consolas,monospace" font-size="16" fill="#CBD5E1">};</text><text x="858" y="290" font-family="Consolas,monospace" font-size="16" fill="#CBD5E1"></text><text x="858" y="312" font-family="Consolas,monospace" font-size="16" fill="#7DD3FC">deploy(developer);</text><text x="858" y="334" font-family="Consolas,monospace" font-size="16" fill="#7DD3FC">const developer = {</text><text x="858" y="356" font-family="Consolas,monospace" font-size="16" fill="#A7F3D0">  name: 'Adhavan B',</text><text x="858" y="378" font-family="Consolas,monospace" font-size="16" fill="#A7F3D0">  stack: ['React','Next.js'],</text><text x="858" y="400" font-family="Consolas,monospace" font-size="16" fill="#A7F3D0">  focus: 'Full Stack',</text><text x="858" y="422" font-family="Consolas,monospace" font-size="16" fill="#A7F3D0">  building: 'Kural AI'</text><text x="858" y="444" font-family="Consolas,monospace" font-size="16" fill="#CBD5E1">};</text><text x="858" y="466" font-family="Consolas,monospace" font-size="16" fill="#CBD5E1"></text><text x="858" y="488" font-family="Consolas,monospace" font-size="16" fill="#7DD3FC">deploy(developer);</text>
+</g></g>
+<rect x="978" y="336" width="36" height="42" fill="#1E293B"/>
+<rect x="918" y="376" width="156" height="10" rx="5" fill="#334155"/>
+</g>
+<!-- desk + keyboard -->
+<rect x="560" y="398" width="640" height="10" fill="#1E293B"/>
+<g><rect x="826" y="368" width="210" height="26" rx="6" fill="#0F1E30" stroke="#334155"/>
+<g fill="#38BDF8"><rect x="840" y="377" width="22" height="7" rx="2"><animate attributeName="opacity" values="1;0.3;1" dur="0.9s" repeatCount="indefinite"/></rect>
+<rect x="870" y="377" width="22" height="7" rx="2"><animate attributeName="opacity" values="0.3;1;0.3" dur="1.1s" repeatCount="indefinite"/></rect>
+<rect x="900" y="377" width="52" height="7" rx="2"/><rect x="960" y="377" width="22" height="7" rx="2"><animate attributeName="opacity" values="1;0.3;1" dur="1s" repeatCount="indefinite"/></rect></g></g>
+</svg>
