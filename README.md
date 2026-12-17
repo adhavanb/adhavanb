@@ -1,4 +1,4 @@
-![Adhavan B](banner.jpg)
+![Adhavan B](banner.svg)
 
 <div align="center">
 
