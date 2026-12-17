@@ -1,3 +1,5 @@
+<img src="./banner.jpg" width="100%" alt="Adhavan B"/>
+
 <div align="center">
 
 # Adhavan B
