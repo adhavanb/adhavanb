@@ -1,4 +1,4 @@
-![Adhavan B - Live Coding](hero-animated-v3.svg)
+![Adhavan B - Live Coding](hero-animated-v4.svg)
 
 <div align="center">
 
@@ -6,14 +6,9 @@
 
 </div>
 
-![216 contributions in the last year](contributions-v3.svg)
-
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=adhavanb&show_icons=true&count_private=true&hide_border=true&bg_color=07182E&title_color=4ADE80&icon_color=38BDF8&text_color=E5E7EB" height="170"/>
-<img src="https://streak-stats.demolab.com?user=adhavanb&hide_border=true&background=07182E&ring=4ADE80&fire=38BDF8&currStreakLabel=FFFFFF&sideLabels=E5E7EB&dates=9CA3AF" height="170"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=adhavanb&bg_color=07182E&color=4ADE80&line=38BDF8&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/adhavan-b-2475913ab)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adhavanbalakrishnan03@gmail.com)
