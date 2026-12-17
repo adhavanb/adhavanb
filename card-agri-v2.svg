@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#111C2E"/></linearGradient>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#38BDF8"/></linearGradient>
+<clipPath id="c"><rect width="400" height="250" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="400" height="250" fill="url(#g)"/>
+<path d="M250 250 L400 90 L400 250 Z" fill="#38BDF8" opacity="0.08"/>
+<path d="M300 250 L400 140 L400 250 Z" fill="#38BDF8" opacity="0.06"/>
+<rect width="400" height="4" fill="url(#a)"/>
+<!-- shine sweep -->
+<rect x="-120" y="0" width="70" height="250" fill="#FFFFFF" opacity="0.05" transform="skewX(-18)">
+<animate attributeName="x" values="-160;520" dur="4.5s" repeatCount="indefinite"/></rect>
+</g>
+<rect x="1" y="1" width="398" height="248" rx="16" fill="none" stroke="#334155"/>
+<g stroke="#38BDF8" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M28 52 L58 34 L88 52"/><line x1="34" y1="88" x2="82" y2="88"/><line x1="40" y1="58" x2="40" y2="88"/><line x1="58" y1="58" x2="58" y2="88"/><line x1="76" y1="58" x2="76" y2="88"/></g>
+<text x="30" y="118" font-family="Arial" font-size="14" font-weight="bold" letter-spacing="3" fill="#38BDF8">COLLEGE WEBSITE</text>
+<text x="30" y="152" font-family="Arial" font-size="29" font-weight="bold" fill="#F8FAFC">JKKM Agricultural</text>
+<text x="30" y="182" font-family="Arial" font-size="17" fill="#94A3B8">Admissions · Faculty · CMS</text>
+<line x1="30" y1="202" x2="370" y2="202" stroke="#1E293B"/>
+<text x="30" y="228" font-family="Consolas,monospace" font-size="15" fill="#CBD5E1">React · TypeScript · PHP</text>
+</svg>
