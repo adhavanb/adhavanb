@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#05070D"/><stop offset="0.55" stop-color="#0A1220"/><stop offset="1" stop-color="#05070D"/>
+</linearGradient>
+<linearGradient id="pink" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#A5F3FC"/><stop offset="0.5" stop-color="#00E5FF"/><stop offset="1" stop-color="#0891B2"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="440" fill="url(#bg)"/>
+<circle cx="930" cy="90" r="86" fill="#00E5FF" opacity="0.85">
+<animate attributeName="cy" values="90;74;90" dur="5s" repeatCount="indefinite"/>
+<animate attributeName="r" values="86;94;86" dur="6s" repeatCount="indefinite"/></circle>
+<circle cx="902" cy="62" r="28" fill="#FFFFFF" opacity="0.14">
+<animate attributeName="cy" values="62;46;62" dur="5s" repeatCount="indefinite"/></circle><circle cx="1030" cy="150" r="64" fill="#164E63" opacity="0.85">
+<animate attributeName="cy" values="150;134;150" dur="6s" repeatCount="indefinite"/>
+<animate attributeName="r" values="64;72;64" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="1009" cy="129" r="21" fill="#FFFFFF" opacity="0.14">
+<animate attributeName="cy" values="129;113;129" dur="6s" repeatCount="indefinite"/></circle><circle cx="980" cy="240" r="96" fill="#05070D" opacity="0.85">
+<animate attributeName="cy" values="240;224;240" dur="7s" repeatCount="indefinite"/>
+<animate attributeName="r" values="96;104;96" dur="8s" repeatCount="indefinite"/></circle>
+<circle cx="948" cy="208" r="32" fill="#FFFFFF" opacity="0.14">
+<animate attributeName="cy" values="208;192;208" dur="7s" repeatCount="indefinite"/></circle><circle cx="1090" cy="300" r="58" fill="#00E5FF" opacity="0.85">
+<animate attributeName="cy" values="300;284;300" dur="8s" repeatCount="indefinite"/>
+<animate attributeName="r" values="58;66;58" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="1071" cy="281" r="19" fill="#FFFFFF" opacity="0.14">
+<animate attributeName="cy" values="281;265;281" dur="8s" repeatCount="indefinite"/></circle><circle cx="900" cy="330" r="52" fill="#164E63" opacity="0.85">
+<animate attributeName="cy" values="330;314;330" dur="9s" repeatCount="indefinite"/>
+<animate attributeName="r" values="52;60;52" dur="10s" repeatCount="indefinite"/></circle>
+<circle cx="883" cy="313" r="17" fill="#FFFFFF" opacity="0.14">
+<animate attributeName="cy" values="313;297;313" dur="9s" repeatCount="indefinite"/></circle><circle cx="1120" cy="110" r="40" fill="#164E63" opacity="0.85">
+<animate attributeName="cy" values="110;94;110" dur="10s" repeatCount="indefinite"/>
+<animate attributeName="r" values="40;48;40" dur="11s" repeatCount="indefinite"/></circle>
+<circle cx="1107" cy="97" r="13" fill="#FFFFFF" opacity="0.14">
+<animate attributeName="cy" values="97;81;97" dur="10s" repeatCount="indefinite"/></circle>
+<g font-family="Arial Black,Arial,sans-serif">
+<text x="72" y="92" font-size="19" letter-spacing="7" fill="#94A3B8" font-family="Arial" font-weight="bold">SOFTWARE DEVELOPER — FULL STACK</text>
+<g transform="skewX(-7)">
+<text x="112" y="196" font-size="104" font-weight="900" letter-spacing="2" fill="#14090D" opacity="0.65">ADHAVAN</text>
+<text x="104" y="188" font-size="104" font-weight="900" letter-spacing="2" fill="url(#pink)">ADHAVAN</text>
+<text x="112" y="292" font-size="104" font-weight="900" letter-spacing="2" fill="#14090D" opacity="0.65">B</text>
+<text x="104" y="284" font-size="104" font-weight="900" letter-spacing="2" fill="#A5F3FC">B</text>
+</g>
+<!-- shard cuts over letters, IN PIECES style -->
+<g fill="#05070D" opacity="0.9">
+<polygon points="210,96 238,96 214,190 196,190"/>
+<polygon points="392,96 414,96 396,190 380,190"/>
+<polygon points="560,96 590,96 560,190 542,190"/>
+<polygon points="150,206 176,206 152,292 136,292"/>
+</g>
+<g fill="#00E5FF">
+<polygon points="640,120 690,104 662,150"><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="3.6s" repeatCount="indefinite"/></polygon>
+<polygon points="700,220 738,208 718,244"><animateTransform attributeName="transform" type="translate" values="0 0;0 10;0 0" dur="4.2s" repeatCount="indefinite"/></polygon>
+</g>
+<text x="72" y="346" font-size="24" letter-spacing="3" fill="#E8F1F1" font-family="Arial">BE CSE (CYBER SECURITY) · TAMIL NADU</text>
+<rect x="72" y="366" width="330" height="2.5" fill="#00E5FF"/>
+<text x="72" y="402" font-size="20" fill="#94A3B8" font-family="Arial">Building Kural AI — Tamil voice agent</text>
+</g>
+</svg>
