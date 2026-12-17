@@ -1,4 +1,4 @@
-![Adhavan B](hero-v6.svg)
+![Adhavan B](hero-v7.svg)
 
 <div align="center">
 
