@@ -38,11 +38,13 @@ I build and deploy live web products for real users. I developed dynamic college
 
 <div align="center">
 
-[![Florist Studio](card-florist.svg)](https://www.floriststudio.co.in/)
-[![Kural AI](card-kural.svg)](https://github.com/adhavanb)
+<a href="https://www.floriststudio.co.in/"><img src="card-florist-v2.svg" width="32%" alt="Florist Studio"/></a>
+<a href="https://github.com/adhavanb"><img src="card-kural-v2.svg" width="32%" alt="Kural AI"/></a>
+<a href="https://jkkmcas.org/"><img src="card-agri-v2.svg" width="32%" alt="JKKM Agricultural Science"/></a>
 
-[![JKKM Agricultural Science](card-agri.svg)](https://jkkmcas.org/)
-[![JKKM Pharmacy](card-pharmacy.svg)](https://jkkmihscp.org/)
+<a href="https://jkkmihscp.org/"><img src="card-pharmacy-v2.svg" width="32%" alt="JKKM Pharmacy"/></a>
+<a href="https://github.com/adhavanb/complete-screen-suite"><img src="card-sentinel-v2.svg" width="32%" alt="CYBER SENTINEL AI"/></a>
+<a href="https://github.com/adhavanb/JKKMCT"><img src="card-jkkmct-v2.svg" width="32%" alt="JKKMCT Website Redesign"/></a>
 
 </div>
 
