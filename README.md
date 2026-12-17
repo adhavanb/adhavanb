@@ -53,7 +53,7 @@ I build and deploy live web products for real users. I developed dynamic college
 
 ![Tech Stack](head4-tech.svg)
 
-![Tech Stack](tech-v9.svg)
+![Tech Stack](tech-v10.svg)
 
 ![Education](head4-education.svg)
 
