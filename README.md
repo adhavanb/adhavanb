@@ -1,17 +1,26 @@
-![Adhavan B](banner.svg)
-
-![216 contributions in the last year](contributions.svg)
+![Adhavan B - Live Coding](hero-animated-v3.svg)
 
 <div align="center">
 
-### Software Developer (Full Stack) · BE CSE (Cyber Security)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2200&pause=700&color=4ADE80&center=true&vCenter=true&width=760&lines=Full+Stack+Developer;Building+Kural+AI+-+Tamil+Voice+Agent;Live+Websites+for+Real+Users;Open+to+Stipend+Internship+Dec+2026)](https://git.io/typing-svg)
 
-Final-year student · JKK Munirajah College of Technology, Erode  
-Injikudi, Peralam, Thiruvarur, Tamil Nadu
+</div>
+
+![216 contributions in the last year](contributions-v3.svg)
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=adhavanb&show_icons=true&count_private=true&hide_border=true&bg_color=07182E&title_color=4ADE80&icon_color=38BDF8&text_color=E5E7EB" height="170"/>
+<img src="https://streak-stats.demolab.com?user=adhavanb&hide_border=true&background=07182E&ring=4ADE80&fire=38BDF8&currStreakLabel=FFFFFF&sideLabels=E5E7EB&dates=9CA3AF" height="170"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=adhavanb&bg_color=07182E&color=4ADE80&line=38BDF8&point=FFFFFF&area=true&hide_border=true" width="100%"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/adhavan-b-2475913ab)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adhavanbalakrishnan03@gmail.com)
 [![Live Work](https://img.shields.io/badge/Live_Work-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.floriststudio.co.in/)
+
+**Final-year BE CSE (Cyber Security)** · JKK Munirajah College of Technology, Erode  
+Injikudi, Peralam, Thiruvarur, Tamil Nadu
 
 </div>
 
@@ -27,49 +36,15 @@ I build and deploy live web products for real users. I developed dynamic college
 
 ## Featured Projects
 
-<table>
-<tr>
-<td width="50%">
+<div align="center">
 
-### Florist Studio
-Live e-commerce website — product listings, online orders, same-day delivery.
+[![Florist Studio](card-florist.svg)](https://www.floriststudio.co.in/)
+[![Kural AI](card-kural.svg)](https://github.com/adhavanb)
 
-**Stack:** Next.js · React · Tailwind CSS · Supabase  
-**Live:** [floriststudio.co.in](https://www.floriststudio.co.in/)  
-**Repo:** [adhavanb/floriststudio](https://github.com/adhavanb/floriststudio)
+[![JKKM Agricultural Science](card-agri.svg)](https://jkkmcas.org/)
+[![JKKM Pharmacy](card-pharmacy.svg)](https://jkkmihscp.org/)
 
-</td>
-<td width="50%">
-
-### Kural AI
-Tamil AI voice agent for small businesses — answers customer calls in Tamil. In development.
-
-**Stack:** Next.js · Bolna · Speech-to-Text · LLM · Text-to-Speech
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### JKKM Agricultural Science
-Dynamic college website — admissions, faculty, news, gallery, admin CMS.
-
-**Stack:** React · TypeScript · Tailwind CSS · PHP · MySQL  
-**Live:** [jkkmcas.org](https://jkkmcas.org/)
-
-</td>
-<td width="50%">
-
-### JKKM Pharmacy
-Dynamic college website — admissions, faculty, news, gallery, admin CMS.
-
-**Stack:** React · TypeScript · Tailwind CSS · PHP · MySQL  
-**Live:** [jkkmihscp.org](https://jkkmihscp.org/)  
-**Repo:** [adhavanb/JKKM_PHARMACY_ERODE](https://github.com/adhavanb/JKKM_PHARMACY_ERODE)
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
@@ -122,5 +97,7 @@ CGPA: 7.35 / 10
 <div align="center">
 
 **adhavanbalakrishnan03@gmail.com · +91 83444 47419**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:07182E,100:14532D&height=110&section=footer&text=Thanks%20for%20visiting&fontSize=26&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
 
 </div>
